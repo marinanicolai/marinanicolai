@@ -1,5 +1,14 @@
 # 👋🏼 Hi, I’m Marina!
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marinanicolai/marinanicolai/output/snake-dark.svg">
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/marinanicolai/marinanicolai/output/snake.svg">
+</picture>
+
+</div>
+
 🌊 I’m a **full-stack web developer** and **AI/ML engineer in progress** with 9+ years of experience building secure, scalable, and data-driven applications. My passion lies in crafting engaging, responsive front-end interfaces while ensuring they seamlessly connect with reliable, high-performance back-end systems.
 
 💡 My career spans developing **ReactJS/TypeScript dashboards, Python services, ASP.NET Core microservices, and real-time kiosk software** for enterprise and federal clients, including USPS. I thrive at the intersection of **frontend usability and backend reliability**, bringing together creativity, problem-solving, and technical rigor.
@@ -72,3 +81,5 @@
 ### 📫 Let's Connect
 
 If you'd like to get in touch or learn more about my journey and experiences, please don't hesitate to reach out!
+
+[![Schedule a call](https://img.shields.io/badge/Schedule_a_30--min_call-292929?style=for-the-badge&logo=cal.com&logoColor=white)](https://cal.com/marina-nicolai-kknqhl/30min)
